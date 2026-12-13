@@ -2,12 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DevLog</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>DevLog</h1>
-  <p>Coming soon.</p>
+  <main>
+    <h1>DevLog</h1>
+
+    <form id="entry-form">
+      <label for="entry-text">What did you build or learn today?</label>
+      <textarea id="entry-text" rows="3" placeholder="e.g. Learned how the DOM works" required></textarea>
+      <button type="submit">Add entry</button>
+    </form>
+
+    <h2>Your entries</h2>
+    <ul id="entry-list"></ul>
+  </main>
+
   <script src="app.js"></script>
 </body>
 </html>
